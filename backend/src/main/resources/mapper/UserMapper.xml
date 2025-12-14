@@ -1,0 +1,3 @@
+<select id="findByUsername" resultType="com.example.demo.user.User">
+    SELECT * FROM users WHERE username = #{username}
+</select>
